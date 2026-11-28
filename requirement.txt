@@ -32,3 +32,6 @@ torch
 
 #embeddind transformers for local
 sentence-transformers
+
+#ui
+streamlit
