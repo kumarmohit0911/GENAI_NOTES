@@ -29,7 +29,7 @@ parser =  PydanticOutputParser(pydantic_object = Person)
 template = PromptTemplate(
 	template = 'Generate the name, age and city if a fictional {place} \n {format_instruction}',
 	input_variable = ['Place'],
-	partial_variable = {'format_instructions': parser.get_format_instruction()}
+	partial_variable = {'format_instructions': parser.get_format_instructions()}
 
 )
 
