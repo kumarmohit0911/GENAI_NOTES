@@ -125,9 +125,3 @@ print(
         include = ["documents","metadatas"]
     )
 )
-
-
-
-
-
-
